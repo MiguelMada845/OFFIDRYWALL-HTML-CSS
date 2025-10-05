@@ -1,0 +1,330 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fafafa;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+header {
+    background-color: #1e1e1e;
+    color: #fff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #f2b632;
+}
+
+
+#hero {
+    background: url('../media/diegos\ 3.jpg') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 300px 20px;
+}
+
+#hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+#hero button {
+    background-color: #080808;
+    border: none;
+    color: #ffffff;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#hero button:hover {
+    background-color: #f2b632;
+}
+
+
+#nosotros {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    scroll-margin-top: 110px;
+}
+
+#nosotros .container {
+    display: flex;
+    flex-direction: column; /* coloca el contenido en columna */
+    align-items: center; /* centra todo horizontalmente */
+    gap: 20px;
+    text-align: center; /* centra el título */
+}
+
+#nosotros h2 {
+    font-size: 2rem;
+    color: #111;
+    margin-bottom: 10px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#nosotros p {
+    max-width: 900px; /* limita el ancho del texto */
+    margin: 10px auto;
+    color: #333;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    text-align: justify; /* alinea el texto */
+}
+
+#nosotros .img-container {
+    width: 100%;
+    max-width: 700px;
+    margin-top: 20px;
+}
+
+#nosotros img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+#nosotros h2,
+#servicios h2,
+#disenos h2 {
+    font-size: 2em;
+    text-align: center;
+    color: rgb(19, 18, 18);
+    margin-bottom: 25px;
+    text-shadow: 
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
+}
+
+#nosotros p {
+    flex: 1 1 50%;
+    font-size: 1.1em;
+}
+
+
+#servicios {
+    background-color: #f9f9f9;
+    padding: 60px 20px;
+    scroll-margin-top: 110px;
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.servicio {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servicio:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.servicio img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.servicio h3 {
+    margin-top: 10px;
+    font-size: 1.3rem;
+    color: #222;
+}
+
+.servicio p {
+    font-size: 1rem;
+    color: #555;
+    margin-top: 10px;
+}
+
+
+#disenos {
+    background-color: #ffffff;
+    padding: 60px 20px;
+    scroll-margin-top: 110px;
+}
+
+.disenos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.diseno {
+    background: #fdfdfd;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.diseno:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.diseno img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 3px solid #0077b6;
+}
+
+.diseno h3 {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: #222;
+}
+
+.diseno p {
+    font-size: 0.95rem;
+    color: #555;
+    padding: 0 10px 15px;
+}
+
+
+#contacto {
+    background-color: #1e1e1e;
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#contacto h2 {
+    color: #f2b632;
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+form label {
+    text-align: left;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    font-size: 1em;
+}
+
+form button {
+    background-color: #f2b632;
+    border: none;
+    color: #222;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form button:hover {
+    background-color: #fff;
+}
+
+
+footer {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    #nosotros .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #hero h1 {
+        font-size: 1.8em;
+    }
+
+    #hero button {
+        padding: 10px 20px;
+        font-size: 1em;
+    }
+}
