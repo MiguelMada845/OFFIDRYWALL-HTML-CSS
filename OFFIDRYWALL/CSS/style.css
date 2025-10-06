@@ -1,4 +1,6 @@
-
+/* ===========================================
+   RESET GENERAL Y CONFIGURACIONES BASE
+   =========================================== */
 * {
     margin: 0;
     padding: 0;
@@ -18,7 +20,9 @@ body {
     margin: 0 auto;
 }
 
-
+/* ===========================================
+   ENCABEZADO Y NAVEGACIÓN PRINCIPAL
+   =========================================== */
 header {
     background-color: #1e1e1e;
     color: #fff;
@@ -53,9 +57,11 @@ nav a:hover {
     color: #f2b632;
 }
 
-
+/* ===========================================
+   SECCIÓN HERO (PORTADA PRINCIPAL)
+   =========================================== */
 #hero {
-    background: url('../media/diegos\ 3.jpg') no-repeat center center/cover;
+    background: url('../media/diegos 3.jpg') no-repeat center center/cover;
     color: #fff;
     text-align: center;
     padding: 300px 20px;
@@ -83,7 +89,9 @@ nav a:hover {
     background-color: #f2b632;
 }
 
-
+/* ===========================================
+   SECCIÓN NOSOTROS
+   =========================================== */
 #nosotros {
     padding: 60px 20px;
     background-color: #ffffff;
@@ -92,28 +100,27 @@ nav a:hover {
 
 #nosotros .container {
     display: flex;
-    flex-direction: column; /* coloca el contenido en columna */
-    align-items: center; /* centra todo horizontalmente */
+    flex-direction: column;
+    align-items: center;
     gap: 20px;
-    text-align: center; /* centra el título */
+    text-align: center;
 }
 
 #nosotros h2 {
     font-size: 2rem;
     color: #111;
     margin-bottom: 10px;
-    text-align: center;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 
 #nosotros p {
-    max-width: 900px; /* limita el ancho del texto */
+    max-width: 900px;
     margin: 10px auto;
     color: #333;
     font-size: 1.1rem;
     line-height: 1.7;
-    text-align: justify; /* alinea el texto */
+    text-align: justify;
 }
 
 #nosotros .img-container {
@@ -130,8 +137,7 @@ nav a:hover {
     margin: 0 auto;
 }
 
-
-
+/* Título compartido para varias secciones */
 #nosotros h2,
 #servicios h2,
 #disenos h2 {
@@ -146,12 +152,9 @@ nav a:hover {
          1px  1px 0 #000;
 }
 
-#nosotros p {
-    flex: 1 1 50%;
-    font-size: 1.1em;
-}
-
-
+/* ===========================================
+   SECCIÓN SERVICIOS
+   =========================================== */
 #servicios {
     background-color: #f9f9f9;
     padding: 60px 20px;
@@ -198,7 +201,9 @@ nav a:hover {
     margin-top: 10px;
 }
 
-
+/* ===========================================
+   SECCIÓN DISEÑOS
+   =========================================== */
 #disenos {
     background-color: #ffffff;
     padding: 60px 20px;
@@ -244,7 +249,9 @@ nav a:hover {
     padding: 0 10px 15px;
 }
 
-
+/* ===========================================
+   SECCIÓN CONTACTO
+   =========================================== */
 #contacto {
     background-color: #1e1e1e;
     color: #fff;
@@ -295,7 +302,9 @@ form button:hover {
     background-color: #fff;
 }
 
-
+/* ===========================================
+   PIE DE PÁGINA (FOOTER)
+   =========================================== */
 footer {
     background-color: #111;
     color: #aaa;
@@ -304,8 +313,11 @@ footer {
     font-size: 0.9em;
 }
 
-
+/* ===========================================
+   DISEÑO RESPONSIVO (MEDIA QUERIES)
+   =========================================== */
 @media (max-width: 768px) {
+    /* Ajuste de encabezado en pantallas pequeñas */
     header .container {
         flex-direction: column;
     }
@@ -314,17 +326,21 @@ footer {
         margin-top: 10px;
     }
 
+    /* Alineación del contenido en “Nosotros” */
     #nosotros .container {
         flex-direction: column;
         text-align: center;
     }
 
+    /* Reducción de tamaño del texto del hero */
     #hero h1 {
         font-size: 1.8em;
     }
 
+    /* Ajuste del botón en móviles */
     #hero button {
         padding: 10px 20px;
         font-size: 1em;
     }
 }
+
